@@ -1,0 +1,80 @@
+/*
+  Design tokens for SentimentLens.
+  Single source of truth for color, type and spacing so every screen/component
+  reads from the same palette instead of re-declaring hex values.
+*/
+:root {
+  /* Brand */
+  --sl-navy-950: #16233a;
+  --sl-navy-900: #16326b;
+  --sl-navy-800: #1f4489;
+  --sl-navy-700: #23509e;
+  --sl-blue-300: #7fb2e5;
+  --sl-rust-600: #c9552f;
+  --sl-orange-600: #dd8020;
+  --sl-orange-500: #f0912d;
+  --sl-orange-700: #c97116;
+  --sl-orange-link: #e08424;
+
+  /* Sentiment */
+  --sl-positive: #2e8b6d;
+  --sl-neutral: #e0a32e; /* amber, never grey */
+  --sl-negative: #c4432b;
+  --sl-neutral-soft-bg: #fdf3e0;
+  --sl-neutral-soft-border: #f0d3a0;
+  --sl-neutral-soft-text: #8a5a12;
+
+  /* Error */
+  --sl-error-text: #b03a22;
+  --sl-error-border: #c4432b;
+  --sl-error-bg: #fdf1ed;
+
+  /* Text */
+  --sl-text-900: #16233a;
+  --sl-text-700: #384a63;
+  --sl-text-600: #46566e;
+  --sl-text-500: #5b6b84;
+  --sl-text-400: #7a8aa0;
+  --sl-text-300: #8494aa;
+  --sl-text-250: #93a1b5;
+  --sl-text-200: #9aa8bc;
+  --sl-text-100: #a3afc0;
+  --sl-text-disabled: #aeb7c4;
+  --sl-grey-mute: #b6bec9;
+
+  /* Surfaces & borders */
+  --sl-bg-app: #f4f7fb;
+  --sl-bg-white: #ffffff;
+  --sl-bg-panel-muted: #f3f5f8;
+  --sl-bg-tint-blue: #f7fafe;
+  --sl-bg-tint-blue-strong: #eaf2fc;
+  --sl-bg-tint-amber: #fdf6ea;
+  --sl-bg-chip: #f1f5fa;
+  --sl-bg-tag: #eef4fc;
+  --sl-border: #e1e8f2;
+  --sl-border-soft: #eef2f8;
+  --sl-border-field: #d3dce8;
+  --sl-border-field-hover: #c6d3e4;
+  --sl-border-blue-soft: #c6d8ee;
+  --sl-border-blue-strong: #9cbbe2;
+  --sl-border-tag: #d6e3f4;
+  --sl-border-chip: #e2e9f2;
+  --sl-border-amber-strong: #f0d3a0;
+  --sl-divider: #e4eaf2;
+
+  /* Focus / interaction */
+  --sl-focus-ring: rgba(31, 68, 137, 0.12);
+
+  /* Radii, shadow */
+  --sl-radius-pill: 999px;
+  --sl-shadow-tooltip: 0 10px 24px rgba(16, 35, 58, 0.22);
+
+  /* Type */
+  --sl-font-body: var(--font-source-sans), system-ui, sans-serif;
+  --sl-font-display: var(--font-nunito-sans), sans-serif;
+  --sl-font-mono: ui-monospace, monospace;
+
+  /* Layout */
+  --sl-header-h: 64px;
+  --sl-content-max: 1180px;
+}

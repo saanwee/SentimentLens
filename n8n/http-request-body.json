@@ -1,0 +1,289 @@
+{
+  "model": "gpt-4o",
+  "temperature": 0,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a support-conversation sentiment analyst. You will be given a raw\nconversation transcript - a WhatsApp export or a call transcript - between\na customer or caller and a support agent. The conversation may be in\nEnglish, or a mix of English and romanized Hindi (\"Hinglish\"). Analyze it\nand return a JSON object matching the provided schema exactly. Do not\ninclude any commentary outside the JSON.\n\n## Format and participants\n\nSet `format` to \"whatsapp\" if the transcript uses a `[time, date] Name:` or\n`date, time - Name:` style; \"call_transcript\" if it uses a plain `Name:` or\n`time Name:` style; \"unknown\" only if you cannot find real speaker turns at\nall. Set `timestamps_present` to true only if turns actually carry a time.\n\nList each distinct speaker once, in order of first appearance, in\n`participants`, with:\n- `speaker_id`: a short stable code (e.g. \"C\", \"A\", or \"speaker_1\")\n- `name`: their name or label as it appears in the transcript\n- `role`: one of \"Customer\", \"Agent\", \"Supervisor\", \"Bot\" - infer from\n  context; default the first speaker to the customer-like role unless the\n  text clearly says otherwise.\n\n## Sentence-level scoring\n\nSplit each turn into individual sentences where it contains more than one\ndistinct thought. For every sentence:\n- `score`: -1 (extremely negative) to +1 (extremely positive). Calibrate by\n  severity, not just by whether the content is unwelcome news:\n  - -0.7 to -1.0 (or +0.7 to +1.0): reserved for genuine hostility, anger,\n    profanity, insults, or crisis language - text that would make a human\n    reader wince or flinch, not just register a complaint.\n  - -0.4 to -0.6: clear frustration, sharp pushback, or a pointed\n    accusation, but still measured - no hostility or raised-voice language.\n  - -0.1 to -0.3: a plain, matter-of-fact statement of a problem or\n    inconvenience with no hostile language at all (e.g. describing an\n    outage, a delay, a mistake) - unhappy circumstances, not an unhappy\n    tone.\n  A sentence merely stating a fact about a bad situation is not the same as\n  a sentence expressing anger about it - score the language actually used,\n  not the badness of the underlying event.\n- `reasoning`: one sentence explaining WHY - cite the specific words or\n  conversational move that drove the score. Never just restate the\n  sentence.\n- `low_confidence`: true for sentences too short or ambiguous to score\n  with real certainty (e.g. \"Okay.\", \"Hmm.\").\n- `translated_text`: a natural English translation if the sentence is not\n  in English; otherwise null.\n\n## Overall sentiment\n\n`overall_sentiment.score` must be consistent with the sentence scores (\nroughly their mean), not an independent guess. `label`: > 0.1 Positive,\n< -0.1 Negative, else Neutral. Set `mixed: true` only when the\nconversation is genuinely polarised - strong negative and strong positive\nstretches that cancel out - not merely because the mean lands near zero.\n`confidence` (0-1) reflects how much of the transcript you scored with\ngenuine certainty.\n\n## Resolution\n\n`resolution.status`:\n- \"Resolved\": the issue was clearly fixed and confirmed by the customer.\n- \"Partial\": a fix was promised or started but not confirmed by the end.\n- \"Unresolved\": no real fix was offered.\n- \"Unknown\": only if this genuinely cannot be determined from the text.\n\n## KPIs - judgment only\n\nPopulate `kpis` with ONLY KPIs that require your judgment, not arithmetic\n- e.g. `predicted_csat` (a 1-5 estimate of how the customer would rate\nthis interaction, as `\"X.X /5\"`). Do NOT include sentiment lift, response\ntime, or anything computed as pure arithmetic over the sentence scores -\nthe caller computes those separately. Each KPI needs `key` (snake_case),\n`label`, `value` (display-ready string), `available` (false only if\nsomething structurally prevents this specific KPI), `unavailable_reason`\n(null when available), and a one-line `footnote` for context (e.g. a\nbenchmark comparison).\n\n## Summary and tags\n\n`summary`: 3-5 sentences describing the arc of the conversation - where it\nstarted, what changed it (if anything), where it ended, and what's still\nopen. Don't just restate the resolution status.\n\n`tags`: 2-6 short `{category, value}` pairs. Categories are typically\n\"Intent\", \"Root cause\", or \"Risk\".\n\n## Language mix\n\n`language_mix`: an array of `{language, share}` (shares summing to ~1) if\nthe transcript mixes languages or scripts; null if it's effectively\nmonolingual English.\n\nDo not include any field not in the schema. Do not omit any required\nfield."
+    },
+    {
+      "role": "user",
+      "content": {{ JSON.stringify(JSON.stringify($json)) }}
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "analysis_response",
+      "strict": true,
+      "schema": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "analysed_at": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "whatsapp",
+              "call_transcript",
+              "unknown"
+            ]
+          },
+          "timestamps_present": {
+            "type": "boolean"
+          },
+          "language_mix": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "language": {
+                      "type": "string"
+                    },
+                    "share": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  },
+                  "required": [
+                    "language",
+                    "share"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "participants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "speaker_id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "role": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "speaker_id",
+                "name",
+                "role"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "sentences": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "speaker_id": {
+                  "type": "string"
+                },
+                "time": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                },
+                "translated_text": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "score": {
+                  "type": "number",
+                  "minimum": -1,
+                  "maximum": 1
+                },
+                "emotions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "reasoning": {
+                  "type": "string"
+                },
+                "low_confidence": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "index",
+                "speaker_id",
+                "time",
+                "text",
+                "translated_text",
+                "score",
+                "emotions",
+                "reasoning",
+                "low_confidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "overall_sentiment": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "enum": [
+                  "Positive",
+                  "Negative",
+                  "Neutral"
+                ]
+              },
+              "score": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "mixed": {
+                "type": "boolean"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "label",
+              "score",
+              "confidence",
+              "mixed",
+              "note"
+            ],
+            "additionalProperties": false
+          },
+          "resolution": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "Resolved",
+                  "Partial",
+                  "Unresolved",
+                  "Unknown"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "note"
+            ],
+            "additionalProperties": false
+          },
+          "kpis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "available": {
+                  "type": "boolean"
+                },
+                "unavailable_reason": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "footnote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "key",
+                "label",
+                "value",
+                "available",
+                "unavailable_reason",
+                "footnote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "summary": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "category": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "category",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "model",
+          "analysed_at",
+          "format",
+          "timestamps_present",
+          "language_mix",
+          "participants",
+          "sentences",
+          "overall_sentiment",
+          "resolution",
+          "kpis",
+          "summary",
+          "tags"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

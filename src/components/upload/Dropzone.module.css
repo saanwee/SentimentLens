@@ -1,0 +1,113 @@
+.zone {
+  margin-top: 26px;
+  min-height: 196px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  cursor: pointer;
+  text-align: center;
+  background: var(--sl-bg-white);
+  border: 1.5px dashed var(--sl-border-field-hover);
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.zone.hasFile {
+  background: var(--sl-bg-tint-blue);
+  border-color: var(--sl-border-blue-strong);
+}
+
+.zone.dragging {
+  background: var(--sl-bg-tint-blue-strong);
+  border-color: var(--sl-navy-800);
+}
+
+.zone.bad {
+  border-color: var(--sl-error-border);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.uploadIcon {
+  width: 46px;
+  height: 46px;
+  border: 2px solid var(--sl-navy-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sl-navy-800);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.emptyTitle {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--sl-text-900);
+}
+
+.emptyHint {
+  font-size: 13.5px;
+  color: var(--sl-text-300);
+}
+
+.staged {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  justify-content: center;
+}
+
+.fileIcon {
+  width: 38px;
+  height: 46px;
+  flex: none;
+  background: var(--sl-bg-white);
+  border: 1px solid var(--sl-border-field-hover);
+  border-top-right-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--sl-navy-800);
+}
+
+.fileMeta {
+  text-align: left;
+}
+
+.fileName {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--sl-text-900);
+}
+
+.fileSub {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--sl-text-300);
+}
+
+.removeButton {
+  margin-left: 8px;
+  background: none;
+  border: none;
+  font-family: var(--sl-font-body);
+  font-size: 13px;
+  color: var(--sl-text-300);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.removeButton:hover {
+  color: var(--sl-error-border);
+}

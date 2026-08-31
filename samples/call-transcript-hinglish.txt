@@ -1,0 +1,12 @@
+00:10 Caller: Mera refund abhi tak nahi aaya, do hafte ho gaye.
+00:18 Agent: I'm sorry to hear that. Let me check your refund status right now.
+00:30 Caller: Pichli baar bhi yehi bola tha aapne.
+00:40 Agent: You're right, and I apologize for the repeat delay. I can see the refund was stuck due to a bank verification issue.
+00:55 Caller: Toh ab kya hoga? Mujhe paise chahiye.
+01:05 Agent: I'm re-initiating it right now with priority processing, you should see it within 48 hours.
+01:15 Caller: Pakka 48 hours mein aa jayega?
+01:22 Agent: Yes, I'm also flagging your account so this doesn't happen again next time.
+01:35 Caller: Theek hai, thoda relief mila sun ke.
+01:42 Agent: I completely understand your frustration. Thank you for your patience, Ananya.
+01:50 Caller: Chalo dekhte hain, thanks for the help.
+01:58 Agent: You're welcome. I'll personally follow up with you tomorrow to confirm.

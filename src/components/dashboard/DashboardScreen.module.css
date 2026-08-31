@@ -1,0 +1,5 @@
+.content {
+  max-width: var(--sl-content-max);
+  margin: 0 auto;
+  padding: 0 24px 72px;
+}

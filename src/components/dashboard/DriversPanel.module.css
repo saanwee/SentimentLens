@@ -1,0 +1,73 @@
+.panel {
+  margin-top: 26px;
+  background: var(--sl-bg-white);
+  border: 1px solid var(--sl-border);
+}
+
+.header {
+  padding: 18px 22px 4px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--sl-font-display);
+  font-weight: 800;
+  font-size: 19px;
+  color: var(--sl-text-900);
+}
+
+.hint {
+  font-size: 12.5px;
+  color: var(--sl-text-250);
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 22px;
+  border-top: 1px solid var(--sl-border-soft);
+  cursor: pointer;
+  background: var(--sl-bg-white);
+  transition: background 120ms ease;
+}
+
+.rowFocused {
+  background: var(--sl-bg-tint-amber);
+}
+
+.bar {
+  width: 4px;
+  align-self: stretch;
+  flex: none;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  font-size: 15.5px;
+  color: var(--sl-text-900);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.meta {
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--sl-text-400);
+}
+
+.score {
+  flex: none;
+  min-width: 62px;
+  text-align: right;
+  font-family: var(--sl-font-display);
+  font-weight: 800;
+  font-size: 17px;
+}

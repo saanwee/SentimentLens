@@ -1,0 +1,74 @@
+.content {
+  display: flex;
+  justify-content: center;
+  padding: 60px 24px 80px;
+}
+
+.column {
+  width: 100%;
+  max-width: 720px;
+}
+
+.heading {
+  font-family: var(--sl-font-display);
+  font-weight: 800;
+  font-size: 32px;
+  color: var(--sl-text-900);
+  letter-spacing: -0.02em;
+}
+
+.subheading {
+  margin-top: 8px;
+  font-size: 15.5px;
+  color: var(--sl-text-500);
+}
+
+.sampleSectionLabel {
+  margin-top: 30px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sl-text-300);
+}
+
+.sampleGrid {
+  margin-top: 14px;
+}
+
+.ctaRow {
+  margin-top: 36px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.ctaHint {
+  font-size: 13.5px;
+  color: var(--sl-text-300);
+}
+
+.ctaButton {
+  height: 50px;
+  padding: 0 30px;
+  border: none;
+  font-family: var(--sl-font-body);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--sl-orange-500);
+  color: var(--sl-bg-white);
+  cursor: pointer;
+  transition: background 140ms ease;
+}
+
+.ctaButton:hover:not(:disabled) {
+  background: var(--sl-orange-600);
+}
+
+.ctaButton:disabled {
+  background: #e3e8ef;
+  color: #a3afc0;
+  cursor: not-allowed;
+}

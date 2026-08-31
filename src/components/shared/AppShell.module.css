@@ -1,0 +1,13 @@
+.shell {
+  min-height: 100vh;
+}
+
+.body {
+  display: flex;
+  align-items: flex-start;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}

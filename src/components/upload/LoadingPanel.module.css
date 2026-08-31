@@ -1,0 +1,88 @@
+.panel {
+  background: var(--sl-bg-white);
+  border: 1px solid var(--sl-border);
+  padding: 44px 44px 40px;
+}
+
+.eyebrow {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sl-text-300);
+}
+
+.fileName {
+  margin-top: 8px;
+  font-family: var(--sl-font-display);
+  font-weight: 800;
+  font-size: 26px;
+  color: var(--sl-text-900);
+}
+
+.stageList {
+  margin-top: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stageRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--sl-border-soft);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  flex: none;
+  background: var(--sl-text-100);
+}
+
+.dot.done {
+  background: var(--sl-positive);
+}
+
+.dot.active {
+  background: var(--sl-orange-500);
+  animation: sl-pulse 1s ease-in-out infinite;
+}
+
+.stageLabel {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--sl-text-100);
+}
+
+.stageLabel.done {
+  color: var(--sl-text-900);
+}
+
+.stageLabel.active {
+  font-weight: 700;
+  color: var(--sl-navy-900);
+}
+
+.stageStatus {
+  margin-left: auto;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sl-text-200);
+}
+
+.progressTrack {
+  margin-top: 28px;
+  height: 3px;
+  background: var(--sl-border-soft);
+}
+
+.progressBar {
+  height: 100%;
+  background: var(--sl-navy-800);
+  transition: width 700ms ease;
+}

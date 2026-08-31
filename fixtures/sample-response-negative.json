@@ -1,0 +1,249 @@
+{
+  "model": "gpt-4o-mini (fixture)",
+  "analysed_at": "2026-08-31T09:05:00+05:30",
+  "format": "call_transcript",
+  "timestamps_present": true,
+  "language_mix": null,
+  "participants": [
+    {
+      "speaker_id": "C",
+      "name": "Caller",
+      "role": "Customer"
+    },
+    {
+      "speaker_id": "A",
+      "name": "Agent",
+      "role": "Agent"
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "speaker_id": "C",
+      "time": "00:14",
+      "text": "I've called three times this month about this overcharge and nothing has changed.",
+      "translated_text": null,
+      "score": -0.3,
+      "emotions": [
+        "frustration"
+      ],
+      "reasoning": "Opens already annoyed, citing repeated unresolved contact — mild-to-moderate negative.",
+      "low_confidence": false
+    },
+    {
+      "index": 1,
+      "speaker_id": "A",
+      "time": "00:22",
+      "text": "I understand that's frustrating. Let me take a look at your account.",
+      "translated_text": null,
+      "score": 0.1,
+      "emotions": [
+        "placating"
+      ],
+      "reasoning": "Scripted acknowledgement with no commitment yet — barely positive, close to neutral.",
+      "low_confidence": false
+    },
+    {
+      "index": 2,
+      "speaker_id": "C",
+      "time": "00:31",
+      "text": "That's what the last two people said too.",
+      "translated_text": null,
+      "score": -0.4,
+      "emotions": [
+        "distrust"
+      ],
+      "reasoning": "Directly undercuts the agent's opening line by citing prior broken promises.",
+      "low_confidence": false
+    },
+    {
+      "index": 3,
+      "speaker_id": "A",
+      "time": "00:40",
+      "text": "I see the charge here, but I don't have the authority to reverse it myself.",
+      "translated_text": null,
+      "score": -0.3,
+      "emotions": [
+        "unhelpfulness"
+      ],
+      "reasoning": "Confirms the problem exists but immediately disclaims the ability to fix it.",
+      "low_confidence": true
+    },
+    {
+      "index": 4,
+      "speaker_id": "C",
+      "time": "00:52",
+      "text": "So why am I even talking to you, then?",
+      "translated_text": null,
+      "score": -0.55,
+      "emotions": [
+        "anger"
+      ],
+      "reasoning": "Directly challenges the agent's usefulness — anger escalating.",
+      "low_confidence": false
+    },
+    {
+      "index": 5,
+      "speaker_id": "A",
+      "time": "01:05",
+      "text": "I can transfer you to billing, but there may be a wait.",
+      "translated_text": null,
+      "score": -0.2,
+      "emotions": [
+        "deflection"
+      ],
+      "reasoning": "Offers a transfer rather than a fix, with a caveat that undercuts it.",
+      "low_confidence": false
+    },
+    {
+      "index": 6,
+      "speaker_id": "C",
+      "time": "01:14",
+      "text": "I was already transferred there twice. Nobody picks up.",
+      "translated_text": null,
+      "score": -0.6,
+      "emotions": [
+        "frustration"
+      ],
+      "reasoning": "Reveals the offered solution has already failed twice — trust deteriorating further.",
+      "low_confidence": false
+    },
+    {
+      "index": 7,
+      "speaker_id": "A",
+      "time": "01:28",
+      "text": "I don't have another option to offer you right now.",
+      "translated_text": null,
+      "score": -0.45,
+      "emotions": [
+        "helplessness"
+      ],
+      "reasoning": "Agent explicitly runs out of options — no path forward offered.",
+      "low_confidence": false
+    },
+    {
+      "index": 8,
+      "speaker_id": "C",
+      "time": "01:40",
+      "text": "This is unbelievable. I'm being charged for something I never agreed to.",
+      "translated_text": null,
+      "score": -0.68,
+      "emotions": [
+        "anger",
+        "disbelief"
+      ],
+      "reasoning": "Reframes the issue as a matter of consent, not just billing — sharp escalation.",
+      "low_confidence": false
+    },
+    {
+      "index": 9,
+      "speaker_id": "A",
+      "time": "01:52",
+      "text": "I hear you, but there's nothing more I can do on my end.",
+      "translated_text": null,
+      "score": -0.5,
+      "emotions": [
+        "resignation"
+      ],
+      "reasoning": "Second explicit admission of no further action — compounding the helplessness.",
+      "low_confidence": false
+    },
+    {
+      "index": 10,
+      "speaker_id": "C",
+      "time": "02:05",
+      "text": "Then I'm cancelling my service and disputing this with my bank.",
+      "translated_text": null,
+      "score": -0.72,
+      "emotions": [
+        "anger",
+        "resolve"
+      ],
+      "reasoning": "Escalates beyond the call itself: cancellation plus an external bank dispute.",
+      "low_confidence": false
+    },
+    {
+      "index": 11,
+      "speaker_id": "A",
+      "time": "02:15",
+      "text": "I can log that as feedback.",
+      "translated_text": null,
+      "score": -0.35,
+      "emotions": [
+        "dismissiveness"
+      ],
+      "reasoning": "Responds to a serious threat with a bureaucratic non-answer — reads as dismissive.",
+      "low_confidence": false
+    },
+    {
+      "index": 12,
+      "speaker_id": "C",
+      "time": "02:28",
+      "text": "Feedback? I want this fixed, not logged.",
+      "translated_text": null,
+      "score": -0.75,
+      "emotions": [
+        "anger"
+      ],
+      "reasoning": "Rejects the previous line outright — the sharpest negative point in the call.",
+      "low_confidence": false
+    },
+    {
+      "index": 13,
+      "speaker_id": "A",
+      "time": "02:40",
+      "text": "I understand your frustration. Is there anything else I can help with today?",
+      "translated_text": null,
+      "score": -0.4,
+      "emotions": [
+        "scripted"
+      ],
+      "reasoning": "Closing script lands as tone-deaf given the unresolved threat that preceded it.",
+      "low_confidence": false
+    }
+  ],
+  "overall_sentiment": {
+    "label": "Negative",
+    "score": -0.44,
+    "confidence": 0.93,
+    "mixed": false,
+    "note": "Steady decline with no turning point: each exchange deepens the caller's frustration rather than resolving it."
+  },
+  "resolution": {
+    "status": "Unresolved",
+    "note": "Caller escalated to cancellation and a bank dispute; agent had no further options to offer."
+  },
+  "kpis": [
+    {
+      "key": "predicted_csat",
+      "label": "Predicted CSAT",
+      "value": "1.6 /5",
+      "available": true,
+      "unavailable_reason": null,
+      "footnote": "Well below the 4.0 median for billing-dispute tickets."
+    }
+  ],
+  "summary": "The caller opens already frustrated about a recurring billing overcharge that two prior agents failed to fix. The agent cannot authorize a reversal and offers no real alternative, and each subsequent exchange — a failed transfer, a repeated dead end, a dismissive 'log it as feedback' — deepens the caller's anger rather than resolving it. There is no turning point: the tone declines almost monotonically and peaks when the caller announces they are cancelling their service and disputing the charge with their bank. The agent's closing script lands as tone-deaf given what preceded it. The case ends unresolved, with the caller escalating outside the company rather than through it.",
+  "tags": [
+    {
+      "category": "Intent",
+      "value": "Billing dispute"
+    },
+    {
+      "category": "Root cause",
+      "value": "Agent lacked authority to reverse the charge"
+    },
+    {
+      "category": "Root cause",
+      "value": "Repeated failed transfers to billing"
+    },
+    {
+      "category": "Risk",
+      "value": "Customer escalating to a bank dispute"
+    },
+    {
+      "category": "Risk",
+      "value": "Churn — cancellation threatened"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+.sidebar {
+  width: 260px;
+  flex: none;
+  background: var(--sl-bg-white);
+  border-right: 1px solid var(--sl-border);
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  position: sticky;
+  top: var(--sl-header-h);
+  height: calc(100vh - var(--sl-header-h));
+  overflow-y: auto;
+}
+
+@media (max-width: 720px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+.newButton {
+  height: 40px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--sl-navy-800);
+  color: var(--sl-navy-800);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.newButton:hover {
+  background: var(--sl-navy-800);
+  color: var(--sl-bg-white);
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sl-text-250);
+  padding: 0 6px;
+}
+
+.empty {
+  padding: 0 6px;
+  font-size: 13px;
+  color: var(--sl-text-300);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.itemRow {
+  position: relative;
+}
+
+.item {
+  display: block;
+  padding: 9px 28px 9px 10px;
+  border-radius: 4px;
+  color: inherit;
+}
+
+.item:hover {
+  background: var(--sl-bg-tint-blue);
+}
+
+.itemActive,
+.itemActive:hover {
+  background: var(--sl-bg-tint-blue-strong);
+}
+
+.itemTitle {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--sl-text-900);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deleteButton {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--sl-text-300);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  border-radius: 3px;
+  transition: opacity 100ms ease, background 100ms ease, color 100ms ease;
+}
+
+.itemRow:hover .deleteButton {
+  opacity: 1;
+}
+
+.deleteButton:hover {
+  background: var(--sl-error-bg);
+  color: var(--sl-error-text);
+}
+
+.deleteButton:disabled {
+  opacity: 1;
+  cursor: default;
+  color: var(--sl-text-200);
+}
+
+.itemMeta {
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--sl-text-300);
+}

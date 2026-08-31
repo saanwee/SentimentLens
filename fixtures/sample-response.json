@@ -1,0 +1,534 @@
+{
+  "model": "gpt-4o-mini (fixture)",
+  "analysed_at": "2026-08-31T17:12:00+05:30",
+  "format": "whatsapp",
+  "timestamps_present": true,
+  "language_mix": [
+    {
+      "language": "English",
+      "share": 0.68
+    },
+    {
+      "language": "Hindi (romanised)",
+      "share": 0.32
+    }
+  ],
+  "participants": [
+    {
+      "speaker_id": "C",
+      "name": "Rohan Mehta",
+      "role": "Customer"
+    },
+    {
+      "speaker_id": "A",
+      "name": "Priya S.",
+      "role": "Agent"
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "speaker_id": "C",
+      "time": "10:02",
+      "text": "Hi, mera internet do din se band hai.",
+      "translated_text": "Hi, my internet has been down for two days.",
+      "score": -0.35,
+      "emotions": [
+        "frustration"
+      ],
+      "reasoning": "Opens with a service complaint stated plainly, not yet angry — mild negative.",
+      "low_confidence": false
+    },
+    {
+      "index": 1,
+      "speaker_id": "A",
+      "time": "10:03",
+      "text": "Good morning Rohan, I'm sorry for the trouble. Let me check your connection right away.",
+      "translated_text": null,
+      "score": 0.42,
+      "emotions": [
+        "empathy",
+        "reassurance"
+      ],
+      "reasoning": "Immediate apology plus a concrete next step reads as genuine de-escalation.",
+      "low_confidence": false
+    },
+    {
+      "index": 2,
+      "speaker_id": "C",
+      "time": "10:03",
+      "text": "Do din ho gaye, koi bhi solution nahi mila.",
+      "translated_text": "It's been two days and I haven't got any solution.",
+      "score": -0.58,
+      "emotions": [
+        "frustration",
+        "annoyance"
+      ],
+      "reasoning": "Restates the delay and explicitly flags the lack of resolution — frustration intensifying.",
+      "low_confidence": false
+    },
+    {
+      "index": 3,
+      "speaker_id": "A",
+      "time": "10:04",
+      "text": "I can see two open tickets on your account. That should not have happened.",
+      "translated_text": null,
+      "score": -0.12,
+      "emotions": [
+        "accountability"
+      ],
+      "reasoning": "Agent admits an internal process failure; short admission, ambiguous tone, low-confidence score.",
+      "low_confidence": true
+    },
+    {
+      "index": 4,
+      "speaker_id": "C",
+      "time": "10:05",
+      "text": "Main ghar se kaam karta hoon, ye bahut serious hai.",
+      "translated_text": "I work from home, this is very serious.",
+      "score": -0.44,
+      "emotions": [
+        "urgency"
+      ],
+      "reasoning": "Raises the personal stakes (WFH dependency), signalling urgency rather than pure anger.",
+      "low_confidence": false
+    },
+    {
+      "index": 5,
+      "speaker_id": "A",
+      "time": "10:06",
+      "text": "Completely understand. Working from home without a line is not acceptable.",
+      "translated_text": null,
+      "score": 0.18,
+      "emotions": [
+        "empathy"
+      ],
+      "reasoning": "Validates the customer's stakes explicitly — mild positive from acknowledgement, not yet a fix.",
+      "low_confidence": false
+    },
+    {
+      "index": 6,
+      "speaker_id": "C",
+      "time": "10:07",
+      "text": "Pehle wale agent ne bola tha 24 hours mein theek ho jayega.",
+      "translated_text": "The previous agent said it would be fixed within 24 hours.",
+      "score": -0.39,
+      "emotions": [
+        "disappointment"
+      ],
+      "reasoning": "Cites a broken promise from an earlier interaction — disappointment, compounding distrust.",
+      "low_confidence": false
+    },
+    {
+      "index": 7,
+      "speaker_id": "A",
+      "time": "10:08",
+      "text": "You were promised a 24 hour resolution and we missed it. I am escalating this now.",
+      "translated_text": null,
+      "score": 0.05,
+      "emotions": [
+        "accountability",
+        "resolve"
+      ],
+      "reasoning": "Owns the missed SLA outright before pivoting to action; near-neutral since the admission itself isn't good news.",
+      "low_confidence": false
+    },
+    {
+      "index": 8,
+      "speaker_id": "C",
+      "time": "10:09",
+      "text": "Escalate karne se kya hoga? Mujhe internet chahiye.",
+      "translated_text": "What will escalating do? I need internet.",
+      "score": -0.62,
+      "emotions": [
+        "anger"
+      ],
+      "reasoning": "Rejects the offered action as a non-answer — sharpest negative line in the conversation.",
+      "low_confidence": false
+    },
+    {
+      "index": 9,
+      "speaker_id": "A",
+      "time": "10:11",
+      "text": "Fair. Here is what I am doing in the next ten minutes, not tomorrow.",
+      "translated_text": null,
+      "score": 0.31,
+      "emotions": [
+        "confidence"
+      ],
+      "reasoning": "Meets the pushback by committing to a concrete timeframe rather than another vague promise.",
+      "low_confidence": false
+    },
+    {
+      "index": 10,
+      "speaker_id": "A",
+      "time": "10:12",
+      "text": "I have booked a field engineer for today between 2 and 4 pm.",
+      "translated_text": null,
+      "score": 0.55,
+      "emotions": [
+        "helpfulness"
+      ],
+      "reasoning": "Concrete, scheduled action — first tangible fix offered in the conversation.",
+      "low_confidence": false
+    },
+    {
+      "index": 11,
+      "speaker_id": "C",
+      "time": "10:12",
+      "text": "Aaj? Pakka?",
+      "translated_text": "Today? For sure?",
+      "score": 0.08,
+      "emotions": [
+        "doubt"
+      ],
+      "reasoning": "Short skeptical check-in; too brief to score strongly either way, flagged low-confidence.",
+      "low_confidence": true
+    },
+    {
+      "index": 12,
+      "speaker_id": "A",
+      "time": "10:13",
+      "text": "Confirmed. Ticket CS-48291, engineer Sandeep, and you will get an SMS in five minutes.",
+      "translated_text": null,
+      "score": 0.6,
+      "emotions": [
+        "assurance"
+      ],
+      "reasoning": "Specific ticket ID, named engineer, and a verifiable follow-up (SMS) — strong assurance.",
+      "low_confidence": false
+    },
+    {
+      "index": 13,
+      "speaker_id": "C",
+      "time": "10:15",
+      "text": "SMS aa gaya.",
+      "translated_text": "The SMS has arrived.",
+      "score": 0.35,
+      "emotions": [
+        "relief"
+      ],
+      "reasoning": "Confirms the promised SMS actually arrived — trust starting to rebuild.",
+      "low_confidence": false
+    },
+    {
+      "index": 14,
+      "speaker_id": "A",
+      "time": "10:15",
+      "text": "Perfect. I have also credited two days of rental back to your account.",
+      "translated_text": null,
+      "score": 0.68,
+      "emotions": [
+        "goodwill"
+      ],
+      "reasoning": "Unprompted compensation offered before being asked — strongest goodwill signal so far.",
+      "low_confidence": false
+    },
+    {
+      "index": 15,
+      "speaker_id": "C",
+      "time": "10:16",
+      "text": "Ye achha kiya, thanks.",
+      "translated_text": "That was good of you, thanks.",
+      "score": 0.62,
+      "emotions": [
+        "gratitude"
+      ],
+      "reasoning": "Explicit thanks in response to the credit — clear positive turn.",
+      "low_confidence": false
+    },
+    {
+      "index": 16,
+      "speaker_id": "C",
+      "time": "10:17",
+      "text": "Par mujhe abhi bhi doubt hai ki line theek hogi.",
+      "translated_text": "But I still doubt the line will actually be fixed.",
+      "score": -0.22,
+      "emotions": [
+        "skepticism"
+      ],
+      "reasoning": "Gratitude is immediately qualified with lingering doubt about the actual fix — mild negative.",
+      "low_confidence": false
+    },
+    {
+      "index": 17,
+      "speaker_id": "A",
+      "time": "10:18",
+      "text": "That is fair after two days. I will personally check at 4:30 pm and message you.",
+      "translated_text": null,
+      "score": 0.4,
+      "emotions": [
+        "ownership"
+      ],
+      "reasoning": "Validates the skepticism instead of dismissing it, and adds personal follow-up ownership.",
+      "low_confidence": false
+    },
+    {
+      "index": 18,
+      "speaker_id": "C",
+      "time": "10:19",
+      "text": "Theek hai. Agar aaj ho gaya to no complaints.",
+      "translated_text": "Alright. If it's done today, no complaints.",
+      "score": 0.28,
+      "emotions": [
+        "conditional"
+      ],
+      "reasoning": "Conditional acceptance — positive but explicitly contingent on the fix landing.",
+      "low_confidence": false
+    },
+    {
+      "index": 19,
+      "speaker_id": "A",
+      "time": "10:20",
+      "text": "One more thing — your router firmware is three versions behind.",
+      "translated_text": null,
+      "score": -0.05,
+      "emotions": [
+        "informative"
+      ],
+      "reasoning": "Purely informational disclosure with no clear valence on its own; low-confidence.",
+      "low_confidence": true
+    },
+    {
+      "index": 20,
+      "speaker_id": "A",
+      "time": "10:20",
+      "text": "Sandeep will flash it on site so this does not repeat.",
+      "translated_text": null,
+      "score": 0.44,
+      "emotions": [
+        "preventive"
+      ],
+      "reasoning": "Frames the firmware issue as already being handled preventively, not just noted.",
+      "low_confidence": false
+    },
+    {
+      "index": 21,
+      "speaker_id": "C",
+      "time": "10:22",
+      "text": "Firmware ka issue tha to pehle kisi ne kyun nahi bataya?",
+      "translated_text": "If it was a firmware issue, why did nobody tell me earlier?",
+      "score": -0.48,
+      "emotions": [
+        "frustration"
+      ],
+      "reasoning": "New frustration surfaces — the disclosure reveals an earlier missed diagnosis, not just a fix.",
+      "low_confidence": false
+    },
+    {
+      "index": 22,
+      "speaker_id": "A",
+      "time": "10:23",
+      "text": "Honestly, it should have been caught on the first call. I have flagged that gap.",
+      "translated_text": null,
+      "score": -0.18,
+      "emotions": [
+        "accountability"
+      ],
+      "reasoning": "Second explicit admission of an internal miss; self-critical tone keeps this mildly negative despite the ownership.",
+      "low_confidence": false
+    },
+    {
+      "index": 23,
+      "speaker_id": "C",
+      "time": "10:24",
+      "text": "Okay.",
+      "translated_text": null,
+      "score": 0,
+      "emotions": [
+        "neutral"
+      ],
+      "reasoning": "Single flat acknowledgement, no discernible sentiment; low-confidence given the brevity.",
+      "low_confidence": true
+    },
+    {
+      "index": 24,
+      "speaker_id": "A",
+      "time": "10:25",
+      "text": "Anything else I can pick up while I have your ticket open?",
+      "translated_text": null,
+      "score": 0.3,
+      "emotions": [
+        "helpfulness"
+      ],
+      "reasoning": "Proactively offers to extend scope beyond the original complaint.",
+      "low_confidence": false
+    },
+    {
+      "index": 25,
+      "speaker_id": "C",
+      "time": "10:26",
+      "text": "Billing mein ek extra charge dikh raha hai.",
+      "translated_text": "There's an extra charge showing on my bill.",
+      "score": -0.3,
+      "emotions": [
+        "concern"
+      ],
+      "reasoning": "Raises a second, unrelated issue — concern rather than anger, but still a complaint.",
+      "low_confidence": false
+    },
+    {
+      "index": 26,
+      "speaker_id": "A",
+      "time": "10:27",
+      "text": "I see a ₹199 installation fee applied twice in June. Removing the duplicate now.",
+      "translated_text": null,
+      "score": 0.5,
+      "emotions": [
+        "resolution"
+      ],
+      "reasoning": "Immediately confirms and fixes the billing error with a specific amount, no pushback.",
+      "low_confidence": false
+    },
+    {
+      "index": 27,
+      "speaker_id": "C",
+      "time": "10:28",
+      "text": "Wah, ye to accha service hai.",
+      "translated_text": "Wow, now this is good service.",
+      "score": 0.72,
+      "emotions": [
+        "delight",
+        "gratitude"
+      ],
+      "reasoning": "Unprompted, enthusiastic praise after the billing fix — strongest positive line in the log.",
+      "low_confidence": false
+    },
+    {
+      "index": 28,
+      "speaker_id": "A",
+      "time": "10:29",
+      "text": "Thank you. Refund of ₹199 will reflect in three working days.",
+      "translated_text": null,
+      "score": 0.55,
+      "emotions": [
+        "clarity"
+      ],
+      "reasoning": "Closes the billing thread with a specific, verifiable timeline.",
+      "low_confidence": false
+    },
+    {
+      "index": 29,
+      "speaker_id": "C",
+      "time": "10:30",
+      "text": "Engineer aaya to main confirm karunga.",
+      "translated_text": "I'll confirm once the engineer arrives.",
+      "score": 0.15,
+      "emotions": [
+        "cautious"
+      ],
+      "reasoning": "Cooperative but conditional — satisfaction still pending the actual visit.",
+      "low_confidence": false
+    },
+    {
+      "index": 30,
+      "speaker_id": "A",
+      "time": "10:31",
+      "text": "Please do. I am keeping this ticket open until you tell me the line is stable.",
+      "translated_text": null,
+      "score": 0.46,
+      "emotions": [
+        "ownership"
+      ],
+      "reasoning": "Explicitly keeps accountability open rather than closing the ticket prematurely.",
+      "low_confidence": false
+    },
+    {
+      "index": 31,
+      "speaker_id": "C",
+      "time": "10:32",
+      "text": "Ab thoda better feel ho raha hai, pehle bilkul bekar tha.",
+      "translated_text": "Feeling a bit better now — earlier it was completely useless.",
+      "score": 0.38,
+      "emotions": [
+        "relief",
+        "criticism"
+      ],
+      "reasoning": "Net positive shift acknowledged, but paired with a pointed criticism of the earlier experience.",
+      "low_confidence": false
+    },
+    {
+      "index": 32,
+      "speaker_id": "A",
+      "time": "10:33",
+      "text": "I appreciate you staying patient through this.",
+      "translated_text": null,
+      "score": 0.5,
+      "emotions": [
+        "gratitude"
+      ],
+      "reasoning": "Agent reciprocates goodwill by acknowledging the customer's patience.",
+      "low_confidence": false
+    },
+    {
+      "index": 33,
+      "speaker_id": "C",
+      "time": "10:34",
+      "text": "Chalo, dekhte hain 4 baje.",
+      "translated_text": "Alright, let's see at 4.",
+      "score": 0.1,
+      "emotions": [
+        "wait"
+      ],
+      "reasoning": "Neutral-to-mildly-positive sign-off; conversation ends in a holding pattern, not resolution.",
+      "low_confidence": false
+    },
+    {
+      "index": 34,
+      "speaker_id": "A",
+      "time": "10:34",
+      "text": "Speaking to you at 4:30. Have a good day, Rohan.",
+      "translated_text": null,
+      "score": 0.45,
+      "emotions": [
+        "warmth"
+      ],
+      "reasoning": "Warm, personal close that reconfirms the earlier 4:30 follow-up commitment.",
+      "low_confidence": false
+    }
+  ],
+  "overall_sentiment": {
+    "label": "Positive",
+    "score": 0.16,
+    "confidence": 0.89,
+    "mixed": true,
+    "note": "Strongly polarised rather than genuinely flat: opposite halves of the conversation cancel out."
+  },
+  "resolution": {
+    "status": "Partial",
+    "note": "Fix promised, not yet confirmed by the customer."
+  },
+  "kpis": [
+    {
+      "key": "predicted_csat",
+      "label": "Predicted CSAT",
+      "value": "3.8 /5",
+      "available": true,
+      "unavailable_reason": null,
+      "footnote": "Below the 4.2 median for outage tickets."
+    }
+  ],
+  "summary": "The customer opened frustrated after a two-day outage and a missed 24-hour resolution promise, and the first third of the conversation is strongly negative. The agent took ownership, booked a same-day field engineer, credited two days of rental and removed a duplicate billing charge, which reversed the tone from sentence 13 onward. The customer ends cooperative but conditional — satisfaction depends on the 4pm engineer visit, so the case is not yet closed. Net sentiment reads neutral only because two strong opposite halves cancel out, not because the conversation was flat.",
+  "tags": [
+    {
+      "category": "Intent",
+      "value": "Service outage"
+    },
+    {
+      "category": "Intent",
+      "value": "Billing dispute"
+    },
+    {
+      "category": "Root cause",
+      "value": "Missed SLA on prior ticket"
+    },
+    {
+      "category": "Root cause",
+      "value": "Stale router firmware"
+    },
+    {
+      "category": "Risk",
+      "value": "Follow-up required 16:30"
+    }
+  ]
+}

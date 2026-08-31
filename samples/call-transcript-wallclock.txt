@@ -1,0 +1,12 @@
+2:14 PM Agent: Thank you for calling support, this is Delna, how can I help you today?
+2:14 PM Caller: Hi, I've been trying to reset my password for an hour and the link keeps expiring.
+2:15 PM Agent: I'm sorry about that, let me look into why the reset link isn't working.
+2:16 PM Agent: I can see the emails were being sent to an old address on file.
+2:16 PM Caller: Oh, that would explain it, I changed my email a while back.
+2:17 PM Agent: I've updated it to the correct one and sent a fresh reset link — that should work now.
+2:18 PM Caller: Got it, let me try.
+2:19 PM Caller: That worked, I'm in now.
+2:19 PM Agent: Great, glad that's sorted. Sorry again for the runaround with the old address.
+2:20 PM Caller: No worries, thanks for catching the actual issue instead of just resending the same link.
+2:20 PM Agent: Happy to help — anything else before we wrap up?
+2:21 PM Caller: That's all, thank you!

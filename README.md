@@ -22,8 +22,6 @@ Built for the **Sentiment Analyzer (Full-Stack + AI)** assignment.
 
 ![n8n workflow](public/n8n-workflow.png)
 
-Frontend never calls OpenAI directly — only this n8n workflow does, matching the required `UI → n8n → AI` separation. `Webhook` receives the upload → `If` checks a secret key → `Code in JavaScript` splits the raw text into speaker turns → `HTTP Request` sends it to OpenAI (gpt-4o) for scoring → `Code in JavaScript1` parses the AI's answer and adds the KPIs that are pure math, not judgment → `Respond to Webhook1` sends the result back. The `false` branch just rejects requests without the right key.
-
 ---
 
 **KPIs implemented:**

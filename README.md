@@ -4,7 +4,7 @@ Upload a support conversation, a WhatsApp export or a call transcript, and get b
 
 Built for the **Sentiment Analyzer (Full-Stack + AI)** assignment.
 
-**Live demo:** _add your deployed link here_
+**Live demo:** https://sentimentlens-liard.vercel.app/
 
 ---
 
